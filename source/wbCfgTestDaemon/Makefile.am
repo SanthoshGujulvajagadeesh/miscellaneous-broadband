@@ -22,4 +22,4 @@ bin_PROGRAMS = wbCfgTestDaemon
 
 wbCfgTestDaemon_SOURCES = wbCfgTestDaemon.c
 
-wbCfgTestDaemon_LDFLAGS = -lccsp_common -lrt -lz -lpthread
+wbCfgTestDaemon_LDFLAGS = -lccsp_common_lite -lrt -lz -lpthread

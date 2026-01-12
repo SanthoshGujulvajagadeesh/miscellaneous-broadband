@@ -22,4 +22,4 @@ lib_LTLIBRARIES = libtime_conversion.la
 
 libtime_conversion_la_SOURCES = time_conversion.c
 
-libtime_conversion_la_LDFLAGS = -lhal_platform -lccsp_common
+libtime_conversion_la_LDFLAGS = -lhal_platform -lccsp_common_lite

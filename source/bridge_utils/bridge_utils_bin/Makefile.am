@@ -31,7 +31,7 @@ bridgeUtils_CPPFLAGS = -I$(top_srcdir)/include \
 
 bridgeUtils_SOURCES = bridge_util.c bridge_creation.c main.c bridge_util_generic.c
 
-bridgeUtils_LDFLAGS =  -lrt -lccsp_common -lsyscfg -lsysevent -lprivilege -lbridge_utils -lsecure_wrapper
+bridgeUtils_LDFLAGS =  -lrt -lccsp_common_lite -lsyscfg -lsysevent -lprivilege -lbridge_utils -lsecure_wrapper
 
 if FEATURE_VTS_BRIDGE_UTIL
 lib_LTLIBRARIES = libbridgeutils.la
@@ -45,7 +45,7 @@ libbridgeutils_la_CPPFLAGS = -I$(top_srcdir)/include \
 
 libbridgeutils_la_SOURCES = bridge_util.c bridge_creation.c bridge_util_generic.c
 
-libbridgeutils_la_LDFLAGS = -lrt -lccsp_common -lsyscfg -lsysevent -lprivilege -lbridge_utils -lsecure_wrapper -shared -fPIC
+libbridgeutils_la_LDFLAGS = -lrt -lccsp_common_lite -lsyscfg -lsysevent -lprivilege -lbridge_utils -lsecure_wrapper -shared -fPIC
 endif
 
 if CORE_NET_LIB_FEATURE_SUPPORT

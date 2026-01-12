@@ -21,4 +21,4 @@ bin_PROGRAMS = FwBankInfo
 
 FwBankInfo_SOURCES = FwBank_Info.c
 
-FwBankInfo_LDFLAGS = -lhal_platform -ltelemetry_msgsender -lccsp_common
+FwBankInfo_LDFLAGS = -lhal_platform -ltelemetry_msgsender -lccsp_common_lite

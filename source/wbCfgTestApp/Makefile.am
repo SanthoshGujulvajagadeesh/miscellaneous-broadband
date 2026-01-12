@@ -22,4 +22,4 @@ bin_PROGRAMS = wbCfgTestApp
 
 wbCfgTestApp_SOURCES = wbCfgTestApp.c
 
-wbCfgTestApp_LDFLAGS = -lwebconfig_framework -lccsp_common -lrt -lz -lpthread
+wbCfgTestApp_LDFLAGS = -lwebconfig_framework -lccsp_common_lite -lrt -lz -lpthread
